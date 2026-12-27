@@ -198,12 +198,15 @@ Phase-locking works well when the translation keeps the layout (label-to-photo, 
 The paper is currently submitted to *Scientific Reports*. If you use this code or dataset, please cite:
 
 ```bibtex
-@article{komurcu2026swiftgan,
-  title   = {Structure-preserving {SAR}-to-optical image translation with bounded {F}ourier phase-locking},
-  author  = {K{\"o}m{\"u}rc{\"u}, K{\"u}r{\c{s}}at and Paura, Vytautas and Gruzauskas, Valentas and Petkevi{\v{c}}ius, Linas},
-  journal = {Scientific Reports},
-  note    = {Submitted},
-  year    = {2026}
+@article{komurcu2027swiftgan,
+  author  = {K{\"o}m{\"u}rc{\"u}, K{\"u}r{\c{s}}at and Paura, Vytautas and Gruzauskas, Valentas and Petkevicius, Linas},
+  title   = {Evaluating Unpaired {SAR}-to-Optical Translation against Co-Registered {Sentinel-1/2} Pairs, with a Case Study of Fixed-Phase Amplitude Modulation},
+  journal = {International Journal of Digital Earth},
+  year    = {2027},
+  volume  = {},
+  number  = {},
+  pages   = {},
+  doi     = {}
 }
 ```
 
