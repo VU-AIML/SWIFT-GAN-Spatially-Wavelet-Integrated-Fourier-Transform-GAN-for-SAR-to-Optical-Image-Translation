@@ -255,7 +255,7 @@ The paper is currently under review at the *International Journal of Digital Ear
 @unpublished{komurcu2026swiftgan,
   author = {K{\"o}m{\"u}rc{\"u}, K{\"u}r{\c{s}}at and Paura, Vytautas and Gruzauskas, Valentas and Petkevicius, Linas},
   title  = {Evaluating Unpaired {SAR}-to-Optical Translation against Co-Registered {Sentinel-1/2} Pairs, with a Case Study of Fixed-Phase Amplitude Modulation},
-  note   = {Manuscript under review at the International Journal of Digital Earth},
+  note   = {Accepted, in press at the International Journal of Digital Earth},
   year   = {2026}
 }
 ```
